@@ -111,7 +111,6 @@
     "name": "La Manada",
     "logo": "la-manada-1-.png",
     "players": [
-      { "nick": "Hermit", "nationality": "ar", "mmr": 0, "id_dota": "145372258" },
       { "nick": "Monthy", "nationality": "pe", "mmr": 0, "id_dota": "252520776" },
       { "nick": "Robo", "nationality": "pe", "mmr": 0, "id_dota": "123953528" },
       { "nick": "Shadow", "nationality": "ar", "mmr": 0, "id_dota": "137313878" },
@@ -131,7 +130,8 @@
       { "nick": "onfir33", "nationality": "ar", "mmr": 0, "id_dota": "117542056" },
       { "nick": "Rampagee", "nationality": "ar", "mmr": 0, "id_dota": "99976296" },
       { "nick": "ashlom", "nationality": "ar", "mmr": 0, "id_dota": "110295195" },
-      { "nick": "fullback", "nationality": "ar", "mmr": 0, "id_dota": "86722079" }
+      { "nick": "fullback", "nationality": "ar", "mmr": 0, "id_dota": "86722079" },
+      { "nick": "Hermit", "nationality": "ar", "mmr": 0, "id_dota": "145372258", "championships": 0 }
     ]
   },
   "TBD_B4": {
@@ -158,7 +158,7 @@
       { "nick": "^^ (aldo)", "nationality": "pe", "mmr": 0, "id_dota": "246008056" },
       { "nick": "Baba Yaga", "nationality": "pe", "mmr": 0, "id_dota": "902238054" },
       { "nick": "FeMof^", "nationality": "ar", "mmr": 0, "id_dota": "148089994" },
-      { "nick": "Synergy", "nationality": "pe", "mmr": 0, "id_dota": "313433186" }
+      { "nick": "Chiquito Craftero", "nationality": "pe", "mmr": 0, "id_dota": "340437868" }
     ]
   },
   "TBD_B6": {

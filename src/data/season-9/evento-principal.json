@@ -1,11 +1,11 @@
 {
   "upper-bracket": {
     "round-1": [
-      { "match": 1, "team1": "Hydra e-Sports", "team2": "Royals", "score1": "TBD", "score2": "TBD" },
+      { "match": 1, "team1": "Hydra e-Sports", "team2": "Royals", "score1": "2", "score2": "1" },
       { "match": 2, "team1": "moaG", "team2": "Team Agentes", "score1": "2", "score2": "0" }
     ],
     "round-2": [
-      { "match": 3, "team1": "moaG", "team2": "TBD", "score1": "TBD", "score2": "TBD" }
+      { "match": 3, "team1": "Hydra e-Sports", "team2": "Royals", "score1": "TBD", "score2": "TBD" }
     ]
   },
   "lower-bracket": {
@@ -15,7 +15,7 @@
     ],
     "round-2": [
       { "match": 6, "team1": "TBD", "team2": "Team Agentes", "score1": "TBD", "score2": "TBD" },
-      { "match": 7, "team1": "TBD", "team2": "TBD", "score1": "TBD", "score2": "TBD" }
+      { "match": 7, "team1": "TBD", "team2": "Royals", "score1": "TBD", "score2": "TBD" }
     ],
     "round-3": [
       { "match": 8, "team1": "TBD", "team2": "TBD", "score1": "TBD", "score2": "TBD" }

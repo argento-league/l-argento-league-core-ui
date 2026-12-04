@@ -8,7 +8,7 @@
       { "nick": "AOMINE", "nationality": "ar", "mmr": 0, "id_dota": "218667050" },
       { "nick": "mitrozon", "nationality": "ar", "mmr": 0, "id_dota": "121672308" },
       { "nick": "messiPRIME", "nationality": "ar", "mmr": 0, "id_dota": "363362292" },
-      { "nick": "Hanzama", "nationality": "pe", "mmr": 0, "id_dota": "133958007" },
+      { "nick": "Roboz", "nationality": "pe", "mmr": 0, "id_dota": "123953528" },
       { "nick": "Murasaki", "nationality": "pe", "mmr": 0, "id_dota": "327034837" },
       { "nick": "SyndramooN", "nationality": "ar", "mmr": 0, "id_dota": "146322819" }
     ]
@@ -24,7 +24,7 @@
       { "nick": "f", "nationality": "ar", "mmr": 0, "id_dota": "397239765" },
       { "nick": "Khantus", "nationality": "ar", "mmr": 0, "id_dota": "156131630" },
       { "nick": "Nope", "nationality": "ar", "mmr": 0, "id_dota": "121930716" },
-      { "nick": "Humblegod", "nationality": "pe", "mmr": 0, "id_dota": "454107685" }
+      { "nick": "Tabu", "nationality": "pe", "mmr": 0, "id_dota": "115267494" }
     ]
   },
   "TBD_A3": {
@@ -64,7 +64,7 @@
       { "nick": "7", "nationality": "cl", "mmr": 0, "id_dota": "203596299" },
       { "nick": "Aricat", "nationality": "cl", "mmr": 0, "id_dota": "173357253" },
       { "nick": "Lezard", "nationality": "cl", "mmr": 0, "id_dota": "101706199" },
-      { "nick": "Skill", "nationality": "pe", "mmr": 0, "id_dota": "151260882" },
+      { "nick": "Kezia", "nationality": "pe", "mmr": 0, "id_dota": "102382586" },
       { "nick": "Alonegx", "nationality": "cl", "mmr": 0, "id_dota": "163391398" },
       { "nick": "shevchenko", "nationality": "cl", "mmr": 0, "id_dota": "257627749" }
     ]
@@ -112,7 +112,6 @@
     "logo": "la-manada-1-.png",
     "players": [
       { "nick": "Monthy", "nationality": "pe", "mmr": 0, "id_dota": "252520776" },
-      { "nick": "Robo", "nationality": "pe", "mmr": 0, "id_dota": "123953528" },
       { "nick": "Shadow", "nationality": "ar", "mmr": 0, "id_dota": "137313878" },
       { "nick": "Ric0 Kbo0m", "nationality": "bo", "mmr": 0, "id_dota": "144524794" },
       { "nick": "Funky Monk", "nationality": "ar", "mmr": 0, "id_dota": "88090492" },
@@ -170,7 +169,6 @@
       { "nick": "Oppie", "nationality": "ar", "mmr": 0, "id_dota": "135179013" },
       { "nick": "Zancrow", "nationality": "ar", "mmr": 0, "id_dota": "232358113" },
       { "nick": "whoisari", "nationality": "ar", "mmr": 0, "id_dota": "454675942" },
-      { "nick": "Kezia", "nationality": "cl", "mmr": 0, "id_dota": "102382586" },
       { "nick": "Ovo1de", "nationality": "ar", "mmr": 0, "id_dota": "78331014" },
       { "nick": "SandevistaN", "nationality": "ar", "mmr": 0, "id_dota": "130234748" }
     ]
